@@ -1,0 +1,171 @@
+    1  history -w
+    2  history -w
+    3  sudo apt install scapy
+    4  sudo pip3 install scapy
+    5  python3
+    6  sudo python3 tcp_syn.py 192.168.1.4 80 500
+    7  clear
+    8  sudo python3 tcp_syn.py 192.168.1.4 80 200
+    9  sudo python3 tcp_syn.py 192.168.1.4 80 500
+   10  sudo python3 udp_flood.py 192.168.1.4 80 500
+   11  sudo python3 icmp_flood.py 192.168.1.4 80 500
+   12  sudo python3 udp_flood.py 192.168.1.4 80 500
+   13  sudo python3 tcp_syn.py 192.168.1.4 80 500
+   14  cd Documents/HW5
+   15  sudo sysctl -w kernel.randomize_va_space=0
+   16  sudo ln -sf /bin/zsh /bin/sh
+   17  gcc -z execstack -o call_shellcode call_shellcode.c
+   18  gcc -DBUF_SIZE=N -o stack -z execstack -fno-stack-protector stack.c
+   19  gcc -DBUF_SIZE=24 -o stack -z execstack -fno-stack-protector stack.c
+   20  sudo chown root stack
+   21  sudo chmod 4755 stack
+   22  gcc -o exploit exploit.c
+   23  ./exploit
+   24  ./stack
+   25  gcc -o exploit exploit.c
+   26  ./exploit
+   27  ./stack
+   28  sudo sysctl -w kernel.randomize_va_space=0
+   29  sudo ln -sf /bin/zsh /bin/sh
+   30  gcc -z execstack -o shellcode shellcode.c
+   31  cd Documents/HW5
+   32  sudo sysctl -w kernel.randomize_va_space=0
+   33  sudo ln -sf /bin/zsh /bin/sh
+   34  gcc -z execstack -o call_shellcode call_shellcode.c
+   35  ./call_shellcode
+   36  gcc -DBUF_SIZE=24 -o stack -z execstack -fno-stack-protector stack.c
+   37  sudo chown root stack
+   38  sudo chmod 4755 stack
+   39  gcc -o exploit exploit.c
+   40  ./exploit
+   41  ./stack
+   42  cd Documents/HW5
+   43  sudo sysctl -w kernel.randomize_va_space=0
+   44  sudo ln -sf /bin/zsh /bin/sh
+   45  gcc -z execstack -o call_shellcode call_shellcode.c
+   46  gcc -DBUF_SIZE=24 -o stack -z execstack -fno-stack-protector stack.c
+   47  sudo chown root stack
+   48  sudo chmod 4755 stack
+   49  gcc -g -o exploit -z execstack -fno-stack-protector exploit.c
+   50  ./exploit
+   51  ./stack
+   52  cd ..
+   53  cd Examples
+   54  sudo sysctl -w kernel.randomize_va_space=0
+   55  sudo ln -sf /bin/zsh /bin/sh
+   56  cd ..
+   57  HW5
+   58  cd HW5
+   59  clear
+   60  gcc -g -o exploit -z execstack -fno-stack-protector exploit.c
+   61  ./exploit
+   62  ./stack
+   63  ./call_shellcode
+   64  sudo sysctl -w kernel.randomize_va_space=0
+   65  sudo ln -sf /bin/zsh /bin/sh
+   66  gcc -g -o exploitX -z execstack -fno-stack-protector exploitX.c
+   67  cd Documents/Examples
+   68  gcc -g -o exploitX -z execstack -fno-stack-protector exploitX.c
+   69  gcc -g -o stackX -z execustack -fno-stack-protector stackX.c
+   70  ./exploitX
+   71  ./stackX
+   72  ./exploitX
+   73  ./stackX
+   74  sudo sysctl -w kernel.randomize_va_space=0
+   75  sudo ln -sf /bin/zsh /bin/sh
+   76  gcc -g -o exploitX -z execstack -fno-stack-protector exploitX.c
+   77  gcc -g -o stackX -z execustack -fno-stack-protector stackX.c
+   78  ./exploitX
+   79  ./stackX
+   80  gcc -z execstack -o shellcode shellcode.c
+   81  gcc -g -o exploitX -z execstack -fno-stack-protector exploitX.c
+   82  gcc -g -o stackX -z execustack -fno-stack-protector stackX.c
+   83  ./exploitX
+   84  ./stackX
+   85  ls -l /bin/sh
+   86  cd Documents/Example
+   87  cd Documents/Examples
+   88  sudo sysclt -w kernel.randomize_va_space=0
+   89  sudo sysctl -w kernel.randomize_va_space=0
+   90  gcc -g -o exploitX -z execstack -fno-stack-protector exploitX.c
+   91  gcc -g -o stackX -z execustack -fno-stack-protector stackX.c
+   92  ./exploitX
+   93  ./stackX
+   94  gcc -g -o exploitX -z execstack -fno-stack-protector exploitX.c
+   95  gcc -g -o stackX -z execustack -fno-stack-protector stackX.c
+   96  ./exploitX
+   97  ./stackX
+   98  ./exploit
+   99  ./exploitX
+  100  ./stackX
+  101  gcc -g -o exploitX -z execstack -fno-stack-protector exploitX.c
+  102  gcc -g -o stackX -z execustack -fno-stack-protector stackX.c
+  103  ./exploitX
+  104  ./stackX
+  105  gcc -g -o exploitX -z execstack -fno-stack-protector exploitX.c
+  106  gcc -g -o stackX -z execustack -fno-stack-protector stackX.c
+  107  ./exploitX
+  108  ./stackX
+  109  cd Examples
+  110  sudo sysctl -w kernel.randomize_va_space=0
+  111  gcc -g -o exploitX -z execstack -fno-stack-protector exploitX.c
+  112  gcc -g -o stackX -z execustack -fno-stack-protector stackX.c
+  113  ./exploitX
+  114  ./stackX
+  115  gcc -g -o exploitX -z execstack -fno-stack-protector exploitX.c
+  116  clear
+  117  git clone "https://github.com/nathan-wong1/cs149.git"
+  118  pwd
+  119  cd ~Desktop
+  120  cd ~/Desktop
+  121  mkdir project
+  122  cd project
+  123  git init
+  124  touch n.txt
+  125  ls
+  126  git status
+  127  git add n.txt
+  128  git status
+  129  git commit -m "This is my first commit!"
+  130  git config --global user.email "nathan.s.wong@sjsu.edu"
+  131  git config --global user.name "nathan-wong1"
+  132  git commit -m "This is my first commit!"
+  133  git branch
+  134  git remote add origin https://github.com/nathan-wong1/cs149.git
+  135  git push -u origin master
+  136  clear
+  137  pwd
+  138  cd ~
+  139  cd Desktop
+  140  ls -latr ; mkdir cs149 ; cd cs149
+  141  git init
+  142  git remote add origin https://github.com/nathan-wong1/cs149.git
+  143  git config --global user.email "nathan.s.wong@sjsu.edu"
+  144  git config --global user.name "nathan-wong1"
+  145  mkdir WS_bonus
+  146  cd WS_bonus
+  147  git add .
+  148  wget -O out.pdf https://tinyurl.com/yy94jltt
+  149  ls -latr
+  150  history > cmds.log
+  151  git add cmds.log
+  152  git commit -m "First Commit" -a
+  153  git pull --rebase origin main
+  154  git branch
+  155  git push -u origin master
+  156  pwd 
+  157  cd ~
+  158  cd Desktop
+  159  ls -latr
+  160  mkdir cs149
+  161  cd cs149
+  162  git init
+  163  git remote add origin https://github.com/nathan-wong1/cs149.git
+  164  git config --global user.email "nathan.s.wong@sjsu.edu"
+  165  git config --global user.name "nathan-wong1"
+  166  mkdir WS_bonus
+  167  cd WS_bonus
+  168  git add .
+  169  wget -O out.pdf https://tinyurl.com/yy94jltt
+  170  ls -latr
+  171  history > cmds.log
